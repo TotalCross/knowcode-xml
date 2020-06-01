@@ -9,7 +9,7 @@
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 		<!-- Set TOTALCROSS_ACTIVATION_KEY or replace locally with your own key. Never commit it. -->
 		<totalcross.activation_key>${env.TOTALCROSS_ACTIVATION_KEY}</totalcross.activation_key>
-		<totalcross.sdkPath>/Users/brunoamuniz/Downloads/totalcross_develop/</totalcross.sdkPath>
+		<totalcross.sdkPath>C:\Users\andre\Documents\Totalcross\Git Projects\KC_sdk6\TotalCross6.0.4\TotalCross\</totalcross.sdkPath>
 	</properties>
 	<dependencies>
 		<dependency>
